@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>add_task</title>
+    <link rel="stylesheet" href="../style/stylesheet.css">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="icon" href="../favicon_icon.svg">
+</head>
+<main class="new-task">
+<body >
+     <button  id="bt">X</button>
+    <form onsubmit="addTask(event)" class="new-task-form">
+        
+        <h2>add task</h2>
+        <br>
+        <label for="name">insert your task</label>
+        <input type="text" id="name" name="name" required="required"maxlength="20">
+        <br>
+        <label for="details">insert the detials of the task</label>
+        <textarea name="details" id="details"maxlength="400"></textarea>
+        <br>
+        <label >choose priority</label>
+        <select name="priority" id="priority" required="required">
+            <option value="empty" ></option>
+            <option value="critical">critical</option>
+            <option value="medium">medium</option>
+            <option value="low">low</option>
+        </select>
+        <br>
+        <button type="submit">add task</button>
+        <P id="nouser"></P>
+       
+    </form>
+    </main>
+     <footer>
+        <div id="footer-animals">
+            <img id="brachi" src="../images/footer/monkey_fo.svgs" alt="monkey">
+            <img id="esty" src="../images/footer/peacock_fo.svg" alt="peacock">
+            <img id="tamar" src="../images/footer/giraffe_fo.svg" alt="giraffe">
+            
+        </div>
+        <h3>Brachi | Esty | Tamar</h3>
+
+    </footer>
+    <script src="../script/add_task.js"></script>
+</body>
+</html>

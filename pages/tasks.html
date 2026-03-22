@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../style/style.css" />
+    <link rel="icon" href="../favicon_icon.svg" />
+    <title>tasks</title>
+  </head>
+  <body>
+    <main class="main-task">
+      <div class="container-tasks" id="container-tasks">
+        <div class="all-tasks">
+          <h1 id="t-t">Taming Time</h1>
+          <button><a href="add_task.html">add a task</a></button>
+          <div class="filter-buttons">
+            <div class="dropdown">
+              <button id="priorityf">priority</button>
+              <div id="pri" class="dropdown-content" data-filter="priority">
+                <a href="#" data-value="critical">critical</a>
+                <a href="#" data-value="medium">medium</a>
+                <a href="#" data-value="low">low</a>
+              </div>
+            </div>
+            <div class="dropdown">
+              <button id="statusf">status</button>
+              <div id="sta" class="dropdown-content" data-filter="status">
+                <a href="#" data-value="to start">to start</a>
+                <a href="#" data-value="in progress">in progress</a>
+                <a href="#" data-value="done">done</a>
+              </div>
+            </div>
+            <button id="reset-filters">reset</button>
+          </div>
+          <div class="all-tasks-son"></div>
+        </div>
+        <div class="left-nav" id="left-nav">
+          <button id="lo" onclick="log_out()"><b>log-out</b></button>
+          <button id="encourage" onclick="encourage()"><b>encourage</b></button>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div id="footer-animals">
+        <img id="brachi" src="../images/footer/monkey_fo.svg" alt="monkey" />
+        <img id="esty" src="../images/footer/peacock_fo.svg" alt="peacock" />
+        <img id="tamar" src="../images/footer/giraffe_fo.svg" alt="giraffe" />
+      </div>
+      <h3>Brachi | Esty | Tamar</h3>
+    </footer>
+    <script src="../script/task_p.js"></script>
+    <script src="../script/tasks.js"></script>
+  </body>
+</html>

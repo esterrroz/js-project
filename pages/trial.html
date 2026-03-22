@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="icon" href="../favicon_icon.svg">
+</head>
+<body>
+      <div class="task-det form-slide-in" id="sideForm"> 
+        <div class="up">
+          <div class="first-child">
+             <h1 id="title">${title}</h1>
+            <h3 id="priority">priority: ${priority}</h3>
+            <h3 id="status">status: ${status}</h3>
+            <div class="timer">
+              <h3>00:00:00</h3>
+              <button>add time</button>
+            </div>
+          </div>
+          <div class="second">
+            <h4>description</h4>
+            <p>${details}</p>
+          </div>
+        </div>
+        <div class="more-det">
+          <div class="editings">
+            <button>done</button>
+            <button>remove</button>
+            <button id="closeBtn">close</button>
+          </div>
+          <img src="${img}" alt="bird-reverse">
+        </div> 
+      </div>
+
+    
+</body>
+</html>
